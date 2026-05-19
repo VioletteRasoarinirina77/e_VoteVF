@@ -1,0 +1,14 @@
+tensorflow>=2.16.0,<2.22.0
+tf-keras
+deepface==0.0.79
+mtcnn
+opencv-python
+numpy
+Pillow
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+passlib[bcrypt]
+python-jose[cryptography]
+cryptography

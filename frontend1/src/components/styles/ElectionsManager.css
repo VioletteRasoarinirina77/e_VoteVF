@@ -1,0 +1,125 @@
+/* === Conteneur principal === */
+.page-container {
+    background: linear-gradient(to right, #dbeafe, #f0f9ff);
+    height: 100vh;
+    /* ✅ Hauteur fixe pour éviter le scroll global */
+    width: 100%;
+    padding: 2rem;
+    overflow: hidden;
+    /* ✅ Pas de scroll horizontal ou vertical */
+    box-sizing: border-box;
+    display: flex;
+}
+
+
+.election-box {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    max-width: 100%;
+    /* ou retire carrément ce champ */
+    width: 100%;
+    height: 100vh;
+    /* ✅ occupe toute la hauteur visible */
+    margin: 0 auto;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* === En-tête (titre + bouton) === */
+.title-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2.5rem;
+}
+
+.title-header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+/* === Zone de scroll infini === */
+.scroll-container {
+    max-height: 65vh;
+    overflow-y: auto;
+    padding-right: 0.5rem;
+    scroll-behavior: smooth;
+}
+
+/* === Carte d'une élection === */
+.election-card {
+    background-color: hsl(210, 5%, 93%);
+    padding: 1.25rem 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+    border-left: 5px solid #007bff;
+    transition: all 0.3s ease;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+
+
+/* === En-tête de carte === */
+.election-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+
+/* === Titre d'une élection === */
+.election-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+/* === Métadonnées (dates, votes, candidats) === */
+.election-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-size: 0.95rem;
+    color: #475569;
+}
+
+
+
+/* === Barre de recherche et tri === */
+.search-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    align-items: center;
+}
+
+/* === Filtre par statut === */
+.filter-buttons {
+    display: flex;
+    gap: 0.8rem;
+    margin-bottom: 2rem;
+}
+
+/* Responsive design */
+@media screen and (max-width: 768px) {
+    .title-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .scroll-container {
+        max-height: 60vh;
+    }
+
+    .election-meta {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
